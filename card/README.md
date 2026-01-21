@@ -5,7 +5,7 @@ This project focuses on clean layout design, reusable card components, and respo
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates:
 - Card-based layout design
@@ -15,17 +15,7 @@ This project demonstrates:
 
 ---
 
-## ✨ Features
-
-- 📱 Fully responsive layout
-- 🧩 Reusable card components
-- 🎨 Simple and clean UI design
-- ⚡ Smooth hover effects
-- 🧭 Easy navigation and structure
-
----
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **React**
 - **Bootstrap 5**
