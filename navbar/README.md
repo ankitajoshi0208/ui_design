@@ -1,12 +1,36 @@
-# React + Vite
+# Navbar 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and aesthetic **navigation bar** built using **React**, **Bootstrap 5**, and **custom CSS**.  
+This project focuses on UI design, responsiveness, and smooth user interaction.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Project Overview
 
-## Expanding the ESLint configuration
+This project showcases:
+- A sticky responsive navbar
+- Pink gradient aesthetic theme
+- Bootstrap collapse (toggle) functionality
+- Smooth hover animations
+- Mobile-friendly design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+
+
+##  Tech Stack
+
+- **React**
+- **Bootstrap 5**
+- **CSS**
+- **Vite**
+- **JavaScript (ES6)**
+
+---
+ ## ScreenShots
+
+ <img width="1336" height="604" alt="image" src="https://github.com/user-attachments/assets/dcb47225-31bf-4cb8-bce9-a3762f2acecf" />
+ 
+ <img width="1298" height="606" alt="image" src="https://github.com/user-attachments/assets/053e741f-3821-4442-baa5-caa8434ee9e4" />
+
+
