@@ -7,29 +7,14 @@ This repository contains two UI projects focused on **layout design, aesthetics,
 
 ##  Projects Included
 
-### 1️⃣ Card-Based Layout UI 
-A clean and responsive card layout suitable for dashboards, portfolios, or product listings.
+### Ui-Design
 
-### 2️⃣  Navbar 
-A stylish responsive navigation bar with smooth hover effects and mobile toggle functionality.
+### Material UI
 
----
+###  Card-Based Layout UI 
 
-##  Features
+###  Navbar 
 
-### 🔹 Card-Based Layout
-- Responsive card grid
-- Hover elevation & shadow effects
-- Clean spacing and alignment
-- Reusable UI components
-- Mobile-friendly layout
-
-### 🔹 Pink Aesthetic Navbar
-- Sticky responsive navbar
-- Pink gradient aesthetic theme
-- Bootstrap hamburger toggle menu
-- Smooth hover underline animation
-- Mobile-first design
 
 ---
 
@@ -46,5 +31,10 @@ A stylish responsive navigation bar with smooth hover effects and mobile toggle 
 ##  ScreenShots
 <img width="1299" height="611" alt="image" src="https://github.com/user-attachments/assets/44079f56-82ab-436f-97d6-4ec953712235" />
 <img width="1295" height="603" alt="image" src="https://github.com/user-attachments/assets/e980dfaa-d810-4c1c-8c31-22b9e85f4300" />
+<img width="450" height="194" alt="image" src="https://github.com/user-attachments/assets/e298a033-4235-4f2f-b4d5-d5edbeeb7bce" />
+![Uploading image.png…]()
+
+
+
 
 
